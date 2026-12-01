@@ -26,7 +26,8 @@ for col in ["download_mbps", "upload_mbps", "latency_ms"]:
 df = df.dropna(subset=["download_mbps", "upload_mbps", "latency_ms"])
 
 # Parse time into time-of-day buckets
-df["hour"] = pd.to_datetime(df["time"], format="%H:%M", errors="coerce").dt.hour
+parsed_time = pd.to_datetime(df["time"].astype(str).str.strip(), format="mixed", errors="coerce")
+df["hour"] = parsed_time.dt.hour
 
 
 def categorize_time(h):
