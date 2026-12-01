@@ -4,8 +4,8 @@ import matplotlib.pyplot as plt
 import pandas as pd
 
 # 1. Load CSV and store in SQLite
-CSV_PATH = "data/network_data.csv"
-DB_PATH = "data/network_data.db"
+CSV_PATH = "data/networkdata.csv"
+DB_PATH = "data/networkdata.db"
 CHARTS_DIR = "charts"
 
 os.makedirs(CHARTS_DIR, exist_ok=True)
