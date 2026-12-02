@@ -37,3 +37,6 @@ Data is collected strictly through **manual, real-world observation and human ef
 | **`latency_ms`** | Numeric | Milliseconds (ms) | Ping/latency value read directly from the screen[cite: 2]. |
 
 git repo link: https://github.com/abraham0-alt/network-data-dcp-26.git
+
+Data Findings
+Findings on the above questions can e found in the charts file of the repo. Furthermore, i've added 2 other charts. One for investigating internet speeds throughout the day and one for latency by network. 
